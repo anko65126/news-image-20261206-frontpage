@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/news-image-20261206/anko65126/news-image-20261206-frontpage/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/anko65126/news-image-20261206-frontpage/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-A one-page newspaper front that sums up Sunday 6 December 2026 in a
-single image: an F-16 goes down over the Strait of Hormuz and a drone
-boat helps save the pilot, a Saudi-led coalition downs a missile bound
-for Riyadh, a tunnel fire in China kills 26, Nidal Hasan is executed
-at Fort Hood, and floods raise health risks for families in tents in
-Gaza — drawn with PIL.
+Sunday 6 December 2026, summed up on one newspaper front page: a
+fighter jet goes down over the Strait of Hormuz and a drone boat
+helps bring its pilot home, a Saudi-led coalition shoots down a
+missile aimed at Riyadh, 26 people die in a tunnel fire in China,
+Nidal Hasan is executed at Fort Hood, and floods put families in
+tents in Gaza at greater health risk. The page is drawn with PIL.
 
 ## Run it
 
